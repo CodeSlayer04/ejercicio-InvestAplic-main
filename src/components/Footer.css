@@ -1,0 +1,40 @@
+.footer {
+  background-color: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: auto; /* Hace que se quede abajo si la pantalla es grande */
+}
+
+.footer p {
+  margin: 0 0 0.5rem 0;
+}
+
+.footer .socials a {
+  color: white;
+  margin: 0 0.5rem;
+  font-size: 1.5rem; /* Tamaño de los iconos */
+  transition: color 0.2s;
+}
+
+.footer .socials a:hover {
+  color: #90e0ef;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .footer {
+    font-size: 0.9rem;
+  }
+  .footer .socials a {
+    display: block;
+    margin: 0.3rem 0;
+  }
+}
+
+.footer .socials {
+  display: flex;          /* Flexbox para alinear horizontal */
+  justify-content: center;/* Centra los iconos horizontalmente */
+  gap: 1rem;              /* Espacio entre iconos */
+  flex-wrap: nowrap;      /* Evita que se rompan a otra línea */
+}
